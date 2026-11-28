@@ -1,0 +1,6 @@
+selenium
+openpyxl
+pandas
+xlrd
+python-dotenv
+keyboard
